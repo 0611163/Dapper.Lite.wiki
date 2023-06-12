@@ -4,7 +4,7 @@
 ```C#
 var session = DapperLiteFactory.GetSession();
 
-session.SetTypeMap<SysUser>(); //设置数据库字段名与实体类属性名映射
+session.SetTypeMap<SysUser>(); //设置数据库字段名与实体类属性名映射(当实体类属性名称和数据库字段名称不一致时需要设置)
 
 var conn = session.GetConnection(); // 获取数据库连接，也可以直接new MySqlConnection
 
